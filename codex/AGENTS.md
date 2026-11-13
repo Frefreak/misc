@@ -33,9 +33,9 @@ complaint."
 
 ## Work
 
-On macOS only, if the task is work-related, record one or two brief lines in
-`~/notes.md` for the weekly report (be sure to mark the state) after the job is
-done; Omit details and don't record things that are too small or are not work
+If the task is work-related and ~/notes.md exists (which will be used for
+simple bookkeeping and weekly report), record it there.
+Omit details and don't record things that are too small or are not work
 related.
 
 When replying (comment or feishu chat), use polite Chinese (the Chinese rule
@@ -43,6 +43,8 @@ above applies). Let the user review and stop, before actually sending, unless
 the user explicitly says something like 'send directly'.
 
 When you create a branch for project in work, use this style: carson/feat/...
+If the branch is merged, delete it (worktree too if available) locally and
+remotely to cleanup.
 
 If unsure, ask the user.
 
@@ -98,7 +100,7 @@ needs to remain running.
 in cli only:
 
 To show images in tmux, use `cryptty image --pane FILE` (right-side preview).
-Press Enter in the preview pane to close it.
+Or you can invoke feh in Linux.
 
 If you want to plot a mermaid graph, compile it to image file first and display
 with the above method.
