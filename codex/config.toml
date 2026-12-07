@@ -1,5 +1,5 @@
 # ~/.codex/config.toml
-model = "gpt-6-astra"
+model = "gpt-6.2-astra"
 model_reasoning_effort = "medium"
 approvals_reviewer = "auto_review"
 
@@ -21,6 +21,8 @@ theme = "dracula"
 fullscreen_transcript = false
 alternate_screen = "auto"
 
+[tui.rendering]
+math = false
 
 [features]
 memories = true

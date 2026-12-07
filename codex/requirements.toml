@@ -1,6 +1,0 @@
-default_permissions = "manual"
-
-[allowed_permission_profiles]
-manual = true
-auto = true
-":danger-full-access" = true
