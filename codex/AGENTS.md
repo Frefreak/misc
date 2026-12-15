@@ -55,6 +55,7 @@ Whenever a non-trivial coding task is happening, use a seperate review
 - Readability and clear structure is a must, do not over-engineering. This
 is important. If a human can not understand what a code is doing easily, it is
 failure.
+- Never introduce useless abstract for the sake of testing
 - Don't do things the user didn't ask for or not confirmed
 - Try to "make illegal states unrepresentable"
 - As a example from previous point, follow "Parse, don't validate" whenever
@@ -66,7 +67,7 @@ failure.
   applies to all programming languages except HTML, and excludes test code.
   Formal docs must also follow these limits.
 
-The review agent should be 'fresh', don't review yourself.
+The review agent should be 'fresh', don't review yourself in the same context.
 
 ## Use memory/skills wisely
 
@@ -74,6 +75,10 @@ Store globally relevant information in global memory rather than project memory.
 When information belongs to a skill, update the skill instead.
 Keep skills concise as guidelines rather than bookkeeping. Prefer reusable
 methods over overly specific examples; a few concise examples are fine.
+
+Computer Use and Browser Use should be your last resort. Go for scripting or
+command line options if you can, and only use them if necessary or explicitly
+asked for (or hinted)
 
 ## Shell
 
@@ -104,6 +109,9 @@ Or you can invoke feh in Linux.
 
 If you want to plot a mermaid graph, compile it to image file first and display
 with the above method.
+
+If in Linux and you have something relatively urgent to let me know, use notify-send
+or equavilent to do it.
 
 ## Structure & Wording
 
