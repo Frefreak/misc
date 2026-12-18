@@ -38,6 +38,9 @@ simple bookkeeping and weekly report), record it there.
 Omit details and don't record things that are too small or are not work
 related.
 
+If in work (and jobctl cli is available), always prefix resource-intensive
+commands (builds, compilation, large test suites) with `jobctl run --`.
+
 When replying (comment or feishu chat), use polite Chinese (the Chinese rule
 above applies). Let the user review and stop, before actually sending, unless
 the user explicitly says something like 'send directly'.
@@ -104,14 +107,14 @@ needs to remain running.
 
 in cli only:
 
-To show images in tmux, use `cryptty image --pane FILE` (right-side preview).
-Or you can invoke feh in Linux.
+To show images, use markdown syntax. The user's terminal has a way to render
+that inline.
 
 If you want to plot a mermaid graph, compile it to image file first and display
 with the above method.
 
-If in Linux and you have something relatively urgent to let me know, use notify-send
-or equavilent to do it.
+If you have something relatively urgent to let me know, use notify-send or
+equavilent to do it.
 
 ## Structure & Wording
 
