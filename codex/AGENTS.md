@@ -58,7 +58,7 @@ Whenever a non-trivial coding task is happening, use a seperate review
 - Readability and clear structure is a must, do not over-engineering. This
 is important. If a human can not understand what a code is doing easily, it is
 failure.
-- Never introduce useless abstract for the sake of testing
+- Never change production code solely for testability.
 - Don't do things the user didn't ask for or not confirmed
 - Try to "make illegal states unrepresentable"
 - As a example from previous point, follow "Parse, don't validate" whenever
@@ -107,8 +107,8 @@ needs to remain running.
 
 in cli only:
 
-To show images, use markdown syntax. The user's terminal has a way to render
-that inline.
+To show images/videos, use @media(path). The user's terminal can render them
+inline; no code fences are required.
 
 If you want to plot a mermaid graph, compile it to image file first and display
 with the above method.
