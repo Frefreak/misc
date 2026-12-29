@@ -91,7 +91,7 @@ searching, reading or checking.
 Prefer simple, readable commands. For example, `kubectl -o yaml` with `rg` or
 `grep` is more readable interactively than JSONPath.
 
-Alongside every command, briefly describe its purpose.
+Begin every command with a simple comment to  describe the purpose.
 
 For an unfamiliar command that can connect to a database, use it without reading
 its file contents.
