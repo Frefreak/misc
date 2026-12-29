@@ -123,6 +123,7 @@ These restrictions apply to responses in both Chinese and English (equivalently)
 - 不允许用：“是/不是”的句式。
 - 不允许用：“不是/而是”的句式。
 - 不允许用：“不做/只做”的结构。
+- 不允许用：类似“本身/真正”的结构。
 - 不允许用：先陈述，再否定转折(未必，不能，尚无...)的结构。
 - 不允许用的词：门禁，硬门，缺口
 
